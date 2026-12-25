@@ -9,6 +9,7 @@
 
 | Project | Description | Live |
 |---------|-------------|------|
+| [Saveetha Campus Tour](https://github.com/Visalan-H/saveetha-campus-tour) | Walk from the gate to the classrooms or fly over my college in 3D, right in your browser | [campus.visalan.me](https://campus.visalan.me/) |
 | [GitReady](https://github.com/Visalan-H/git-ready) | Rewrite a messy commit history from your browser. Sign in with GitHub, pick a repo, push a clean history | [gitready.visalan.me](https://gitready.visalan.me) |
 | [bugfix](https://github.com/Visalan-H/bugfix) | Practise the Amazon bug-fixing round on 40 buggy Node/Express apps, with tests in the browser, hidden tests and a clock | [bug.visalan.me](https://bug.visalan.me) |
 | [Idlee](https://github.com/Visalan-H/idlee) | Reads the college portal and ranks the nearest free classroom by walking distance | [idlee.visalan.me](https://idlee.visalan.me) |
